@@ -22,7 +22,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/ja3gxx/proprietary/vendor/bin/cbd:$(TARGET_COPY_OUT_VENDOR)/bin/cbd \
     vendor/samsung/ja3gxx/proprietary/vendor/bin/gpsd:$(TARGET_COPY_OUT_VENDOR)/bin/gpsd \
     vendor/samsung/ja3gxx/proprietary/vendor/lib/hw/gps.universal5410.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gps.universal5410.so \
-    vendor/samsung/ja3gxx/proprietary/vendor/lib/libprotobuf-cpp-fooo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-fooo.so \
     vendor/samsung/ja3gxx/proprietary/vendor/lib/libsec-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsec-ril.so \
     vendor/samsung/ja3gxx/proprietary/vendor/lib/libsecnativefeature.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsecnativefeature.so \
     vendor/samsung/ja3gxx/proprietary/vendor/lib/libwrappergps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwrappergps.so \
