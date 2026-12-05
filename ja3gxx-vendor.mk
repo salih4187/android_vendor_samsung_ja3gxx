@@ -18,7 +18,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/ja3gxx
 
 PRODUCT_COPY_FILES += \
-    vendor/samsung/ja3gxx/proprietary/lib/hw/audio.primary.universal5410.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/audio.primary.universal5410.so \
     vendor/samsung/ja3gxx/proprietary/vendor/bin/cbd:$(TARGET_COPY_OUT_VENDOR)/bin/cbd \
     vendor/samsung/ja3gxx/proprietary/vendor/bin/gpsd:$(TARGET_COPY_OUT_VENDOR)/bin/gpsd \
     vendor/samsung/ja3gxx/proprietary/vendor/lib/hw/gps.universal5410.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gps.universal5410.so \
